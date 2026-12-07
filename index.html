@@ -1,90 +1,97 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sahar Hasanen - Portfolio</title>
+<title>Sahar Hussein | Portfolio</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
-body{background:#0a0a12;color:#fff;overflow-x:hidden}
-nav{display:flex;justify-content:space-between;padding:20px 40px;position:fixed;width:100%;background:rgba(10,10,18,.9);z-index:10}
-nav b{font-size:22px} nav b span{color:#a855f7}
-nav a{color:#ccc;text-decoration:none;margin-left:20px;font-size:14px}
-.hero{display:flex;align-items:center;justify-content:space-between;padding:140px 60px 80px;gap:30px;flex-wrap:wrap}
-.hero h1{font-size:55px;line-height:1.1} .hero h1 span{color:#a855f7}
-.hero p{color:#bbb;margin:18px 0;font-size:18px;max-width:520px}
-.btn{background:#a855f7;color:#fff;padding:12px 28px;border-radius:30px;text-decoration:none;display:inline-block;font-weight:bold;box-shadow:0 0 25px #a855f7}
-.hero-img{width:320px;height:400px;object-fit:cover;border-radius:20px;border:3px solid #a855f7;box-shadow:0 0 40px #a855f755}
-section{padding:70px 60px}
-h2{font-size:36px;margin-bottom:25px} h2 span{color:#a855f7}
-.card{background:#15151f;padding:25px;border-radius:18px;margin-bottom:20px;border:1px solid #2a2a3a}
-.card h3{color:#c084fc;margin-bottom:10px}
-.card p{color:#bbb;line-height:1.6}
-.tag{display:inline-block;background:#a855f722;color:#d8b4fe;padding:5px 12px;border-radius:20px;font-size:12px;margin:8px 5px 0 0}
-.about-wrap{display:flex;gap:25px;flex-wrap:wrap}
-.about-wrap img{width:240px;height:300px;object-fit:cover;border-radius:16px;border:2px solid #a855f7}
-.cert{background:linear-gradient(135deg,#a855f7,#6b21a8);padding:30px;border-radius:18px}
-.contact{text-align:center;background:#12121c}
-.contact a{color:#c084fc}
-footer{text-align:center;padding:20px;color:#666;font-size:13px}
-@media(max-width:700px){.hero{padding:120px 20px 50px} section{padding:50px 20px} .hero h1{font-size:38px}}
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,sans-serif}
+  body{background:#0f0f1a;color:white}
+  header{background:linear-gradient(135deg,#1a0b2e,#4a1a6b);padding:40px 20px;text-align:center}
+  header img{width:180px;height:180px;object-fit:cover;border-radius:50%;border:4px solid #a855f7;box-shadow:0 0 20px #a855f7}
+  header h1{font-size:32px;margin-top:15px}
+  header p{color:#d8b4fe;margin-top:5px}
+  .btn{display:inline-block;background:#a855f7;color:white;padding:10px 25px;border-radius:25px;text-decoration:none;margin-top:15px;font-weight:bold}
+  section{max-width:800px;margin:30px auto;padding:0 20px}
+  h2{color:#c084fc;border-bottom:2px solid #a855f7;padding-bottom:8px;margin-bottom:15px}
+  .card{background:#1e1e2e;padding:20px;border-radius:15px;margin-bottom:15px}
+  .about{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+  .about img{width:220px;border-radius:15px}
+  .skills span{display:inline-block;background:#2e2e4a;padding:8px 15px;border-radius:20px;margin:5px;font-size:14px}
+  .cert-card img{width:100%;border-radius:10px;margin-bottom:10px;border:2px solid #a855f7}
+  .cert-card h3{color:#e9d5ff}
+  footer{text-align:center;padding:20px;color:#aaa;font-size:14px}
+  a{color:#c084fc}
 </style>
 </head>
 <body>
 
-<nav><b>SAHAR<span>.</span></b><div><a href="#about">About</a><a href="#projects">Projects</a><a href="#cert">Certificates</a><a href="#contact">Contact</a></div></nav>
+<header>
+  <img src="formal.jpg" alt="Sahar Hussein">
+  <h1>Sahar Hussein</h1>
+  <p>Student at Al-Azhar University | Faculty of Commerce - MIS</p>
+  <p>Future Frontend Developer & UI Designer</p>
+  <a class="btn" href="https://github.com/shrhsyn270-stack" target="_blank">My GitHub</a>
+</header>
 
-<div class="hero">
-  <div>
-    <p style="color:#a855f7">👋 Hi, I'm</p>
-    <h1>Sahar Hasanen<br><span>Smart Systems<br>Developer</span></h1>
-    <p>I build smart solutions that make life easier. I love leading teams and learning everything new.</p>
-    <a class="btn" href="#projects">View My Work ↓</a>
-  </div>
-  <!-- حطي صورتك الفورمال هنا بدل formal.jpg -->
-  <img class="hero-img" src="formal.jpg" alt="Sahar Hasanen">
-</div>
-
-<section id="about">
-  <h2>About <span>Me</span></h2>
-  <div class="about-wrap">
-    <!-- حطي صورتك اللي من بره هنا بدل outdoor.jpg -->
-    <img src="outdoor.jpg" alt="Sahar Outdoor">
-    <div style="flex:1;min-width:280px">
-      <p style="color:#bbb;line-height:1.8;font-size:17px">I'm Sahar Hasanen Mahamoud Ismail, Computer Science student at Innovation University - Year 1.<br><br>I love turning ideas into real projects. I led my team in building UniPulse and Smart Garage, and I'm always learning something new - from Web Development to Hardware.</p>
-      <div><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Hardware</span><span class="tag">Team Leader</span></div>
+<section>
+  <h2>About Me - عني</h2>
+  <div class="card about">
+    <img src="outdoor.jpg" alt="Sahar outdoor">
+    <div style="flex:1;min-width:250px">
+      <p>أنا سهر حسانين، طالبة في كلية التجارة - جامعة الأزهر، قسم نظم المعلومات الإدارية MIS.</p><br>
+      <p>مهتمة بالبرمجة وتصميم الواجهات، وبحب أتعلم كل جديد في التكنولوجيا. طموحي أكون Frontend Developer شاطرة.</p><br>
+      <p><b>المكان:</b> الشرقية، مصر<br>
+      <b>الجامعة:</b> Al-Azhar University</p>
     </div>
   </div>
 </section>
 
-<section id="projects">
-  <h2>My <span>Projects</span></h2>
-  <div class="card">
-    <h3>1. UniPulse - Smart Classroom System</h3>
-    <p>A smart system that saves electricity in lecture halls. When a student enters, lights turn on automatically. When the hall is empty, lights turn off. It also shows if the hall is full or available.</p>
-    <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Smart System</span>
+<section>
+  <h2>Skills - مهاراتي</h2>
+  <div class="card skills">
+    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git & GitHub</span><span>Computer Hardware</span><span>UI Design</span><span>Microsoft Office</span>
+  </div>
+</section>
+
+<section>
+  <h2>Certificates - شهاداتي</h2>
+  <div class="card cert-card">
+    <img src="certificate.jpg" alt="Cisco Certificate">
+    <h3>Computer Hardware Basics</h3>
+    <p>Cisco Networking Academy</p>
+    <p style="font-size:13px;color:#aaa">Date: 05 Dec 2026 | Sahar Hasanen Mahamoud Ismail</p>
+    <p style="font-size:12px;color:#888">Cert ID: 154a44a2-aba8-40f1-b6fe-65fb2cdcb4da</p>
   </div>
   <div class="card">
-    <h3>2. Smart Garage - Smart Parking System</h3>
-    <p>A smart garage that opens automatically when a car arrives. It measures the car's speed and records the exact entry time.</p>
-    <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Automation</span>
+    <h3>HTML & CSS - Basics</h3>
+    <p>Self-Learning / Elzero Web School</p>
   </div>
 </section>
 
-<section id="cert">
-  <h2>My <span>Certificates</span></h2>
-  <div class="cert">
-    <h3>🏆 Computer Hardware Basics</h3>
-    <p style="margin-top:10px">Cisco Networking Academy - Innovation University<br>Issued: 05 Dec 2026 | Instructor: Ahmed Salama</p>
+<section>
+  <h2>Projects - مشاريعي</h2>
+  <div class="card">
+    <h3>🌸 My Personal Portfolio</h3>
+    <p>موقع شخصي لعرض مهاراتي وشهاداتي - معمول بـ HTML & CSS</p>
+    <a href="https://github.com/shrhsyn270-stack/portfolio" target="_blank">شوف المشروع على GitHub</a>
+  </div>
+  <div class="card">
+    <h3>💻 Hardware Basics Project</h3>
+    <p>مشروع تطبيقي بعد كورس Cisco لفهم مكونات الكمبيوتر</p>
   </div>
 </section>
 
-<section id="contact" class="contact">
-  <h2>Let's <span>Work Together</span></h2>
-  <p style="color:#bbb;margin:15px 0">Email: <a href="mailto:shrhsyn270@gmail.com">shrhsyn270@gmail.com</a><br>GitHub: <a href="https://github.com/shrhsyn270-stack">shrhsyn270-stack</a><br>Innovation University - Computer Science</p>
-  <br><a class="btn" href="mailto:shrhsyn270@gmail.com">Contact Me</a>
+<section>
+  <h2>Contact - تواصلي معايا</h2>
+  <div class="card">
+    <p>📧 Email: sahar.hussein@email.com</p>
+    <p>🐙 GitHub: <a href="https://github.com/shrhsyn270-stack" target="_blank">shrhsyn270-stack</a></p>
+    <p>📍 El-Huseiniya, Al Sharqia, Egypt</p>
+  </div>
 </section>
 
-<footer>Made with ❤️ by Sahar Hasanen - 2026</footer>
+<footer>Made with ❤️ by Sahar Hussein - 2026</footer>
+
 </body>
 </html>
