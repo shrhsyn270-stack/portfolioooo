@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sahar Hasanen - Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:#0a0a12;color:#fff;overflow-x:hidden}
+nav{display:flex;justify-content:space-between;padding:20px 40px;position:fixed;width:100%;background:rgba(10,10,18,.9);z-index:10}
+nav b{font-size:22px} nav b span{color:#a855f7}
+nav a{color:#ccc;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{display:flex;align-items:center;justify-content:space-between;padding:140px 60px 80px;gap:30px;flex-wrap:wrap}
+.hero h1{font-size:55px;line-height:1.1} .hero h1 span{color:#a855f7}
+.hero p{color:#bbb;margin:18px 0;font-size:18px;max-width:520px}
+.btn{background:#a855f7;color:#fff;padding:12px 28px;border-radius:30px;text-decoration:none;display:inline-block;font-weight:bold;box-shadow:0 0 25px #a855f7}
+.hero-img{width:320px;height:400px;object-fit:cover;border-radius:20px;border:3px solid #a855f7;box-shadow:0 0 40px #a855f755}
+section{padding:70px 60px}
+h2{font-size:36px;margin-bottom:25px} h2 span{color:#a855f7}
+.card{background:#15151f;padding:25px;border-radius:18px;margin-bottom:20px;border:1px solid #2a2a3a}
+.card h3{color:#c084fc;margin-bottom:10px}
+.card p{color:#bbb;line-height:1.6}
+.tag{display:inline-block;background:#a855f722;color:#d8b4fe;padding:5px 12px;border-radius:20px;font-size:12px;margin:8px 5px 0 0}
+.about-wrap{display:flex;gap:25px;flex-wrap:wrap}
+.about-wrap img{width:240px;height:300px;object-fit:cover;border-radius:16px;border:2px solid #a855f7}
+.cert{background:linear-gradient(135deg,#a855f7,#6b21a8);padding:30px;border-radius:18px}
+.contact{text-align:center;background:#12121c}
+.contact a{color:#c084fc}
+footer{text-align:center;padding:20px;color:#666;font-size:13px}
+@media(max-width:700px){.hero{padding:120px 20px 50px} section{padding:50px 20px} .hero h1{font-size:38px}}
+</style>
+</head>
+<body>
+
+<nav><b>SAHAR<span>.</span></b><div><a href="#about">About</a><a href="#projects">Projects</a><a href="#cert">Certificates</a><a href="#contact">Contact</a></div></nav>
+
+<div class="hero">
+  <div>
+    <p style="color:#a855f7">👋 Hi, I'm</p>
+    <h1>Sahar Hasanen<br><span>Smart Systems<br>Developer</span></h1>
+    <p>I build smart solutions that make life easier. I love leading teams and learning everything new.</p>
+    <a class="btn" href="#projects">View My Work ↓</a>
+  </div>
+  <!-- حطي صورتك الفورمال هنا بدل formal.jpg -->
+  <img class="hero-img" src="formal.jpg" alt="Sahar Hasanen">
+</div>
+
+<section id="about">
+  <h2>About <span>Me</span></h2>
+  <div class="about-wrap">
+    <!-- حطي صورتك اللي من بره هنا بدل outdoor.jpg -->
+    <img src="outdoor.jpg" alt="Sahar Outdoor">
+    <div style="flex:1;min-width:280px">
+      <p style="color:#bbb;line-height:1.8;font-size:17px">I'm Sahar Hasanen Mahamoud Ismail, Computer Science student at Innovation University - Year 1.<br><br>I love turning ideas into real projects. I led my team in building UniPulse and Smart Garage, and I'm always learning something new - from Web Development to Hardware.</p>
+      <div><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Hardware</span><span class="tag">Team Leader</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>My <span>Projects</span></h2>
+  <div class="card">
+    <h3>1. UniPulse - Smart Classroom System</h3>
+    <p>A smart system that saves electricity in lecture halls. When a student enters, lights turn on automatically. When the hall is empty, lights turn off. It also shows if the hall is full or available.</p>
+    <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Smart System</span>
+  </div>
+  <div class="card">
+    <h3>2. Smart Garage - Smart Parking System</h3>
+    <p>A smart garage that opens automatically when a car arrives. It measures the car's speed and records the exact entry time.</p>
+    <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Automation</span>
+  </div>
+</section>
+
+<section id="cert">
+  <h2>My <span>Certificates</span></h2>
+  <div class="cert">
+    <h3>🏆 Computer Hardware Basics</h3>
+    <p style="margin-top:10px">Cisco Networking Academy - Innovation University<br>Issued: 05 Dec 2026 | Instructor: Ahmed Salama</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Let's <span>Work Together</span></h2>
+  <p style="color:#bbb;margin:15px 0">Email: <a href="mailto:shrhsyn270@gmail.com">shrhsyn270@gmail.com</a><br>GitHub: <a href="https://github.com/shrhsyn270-stack">shrhsyn270-stack</a><br>Innovation University - Computer Science</p>
+  <br><a class="btn" href="mailto:shrhsyn270@gmail.com">Contact Me</a>
+</section>
+
+<footer>Made with ❤️ by Sahar Hasanen - 2026</footer>
+</body>
+</html>
